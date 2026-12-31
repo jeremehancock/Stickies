@@ -1,0 +1,10 @@
+# Not part of the site. Coolify copies the whole repo into the web server's
+# folder, so anything not listed here can be opened on the live site.
+.git
+.gitignore
+.dockerignore
+.agents
+.claude
+openspec
+CLAUDE.md
+README.md
