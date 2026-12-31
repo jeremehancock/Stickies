@@ -26,8 +26,9 @@ Open `index.html` (double-click the file, or serve the folder). That's it.
 - **Change Color** — every new note is created in a random color; hover a note and
   click the color button to pick a different one.
 - **Font** — hover a note and choose from 5 fonts: Sans Serif, Serif, Monospace,
-  Handwritten, or Rounded. Each note can use a different font. All fonts use
-  system font stacks, so they work offline on every device.
+  Handwritten, or Rounded. Each note can use a different font. All but
+  Rounded use fonts already on your device. Rounded downloads Nunito from Google
+  Fonts, and uses a font from your device when it's offline.
 - **Text Size** — hover a note and pick Small, Medium, Large, or X-Large. The
   size applies to all text in the note, including rendered Markdown content.
 - **Tilt** — hover a note and use the tilt button to choose how much it leans,
@@ -126,11 +127,13 @@ it to a JSON file and **Import** it wherever you like (see above).
 ## Built with
 
 Vanilla HTML, CSS and JavaScript in one file. No frameworks and no build step.
-The only external pieces are the two optional, CDN-loaded libraries used for
+The only external pieces are the Nunito font from Google Fonts, used by the
+Rounded note font, and the two optional, CDN-loaded libraries used for
 Markdown rendering — [marked](https://marked.js.org/) and
-[DOMPurify](https://github.com/cure53/DOMPurify). They're pinned to a specific
-version with Subresource Integrity hashes and are entirely optional: without them
-(offline) the app runs exactly as before, just with plain-text notes.
+[DOMPurify](https://github.com/cure53/DOMPurify). The libraries are pinned to a specific
+version with Subresource Integrity hashes and all of it is entirely optional: offline,
+the app runs exactly as before, just with plain-text notes and a device font for
+Rounded.
 
 ## License
 
