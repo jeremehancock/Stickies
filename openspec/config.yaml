@@ -13,6 +13,8 @@ context: |
       an exact version with Subresource Integrity hashes. They are optional by
       design: offline, they fail to load and notes fall back to plain text.
       Any change must keep that offline fallback working.
+    - The only other external piece is the Nunito font from Google Fonts, used
+      by the Rounded note font. Offline, Rounded falls back to a device font.
 
   Storage:
     - Notes, board name and theme live in the browser's localStorage on that
@@ -26,13 +28,14 @@ context: |
       swipeable pages (max 8), bottom sheets, and a per-note control bar.
     - A note's page is stored even on desktop, so a board organized on a phone
       keeps its pages.
-    - Per-note settings: color, font (5 system stacks), text size, tilt angle.
+    - Per-note settings: color, font (5 choices), text size, tilt angle.
     - Dark mode is the default; the theme choice is remembered.
 
   Conventions:
     - Keep it dependency-free and buildless. Prefer adding to index.html over
       introducing tooling.
-    - Fonts use system font stacks so they work offline everywhere.
+    - Fonts use system font stacks so they work offline everywhere, except
+      Rounded, which loads Nunito and falls back to a system font offline.
     - Commit subjects read as plain sentences describing the effect, e.g.
       "Shorten the sheet titles so they clear the grip". Not conventional
       commits.
